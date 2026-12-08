@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Демосервис ShiftSec</title>
+    <style>
+      body {
+        margin: 0;
+        padding: clamp(1.5rem, 8vw, 5rem);
+        color: #18332f;
+        background: #f5f8f6;
+        font-family: Inter, system-ui, sans-serif;
+      }
+      h1 { margin: 0 0 1rem; font-size: clamp(1.6rem, 4vw, 2.5rem); }
+      #service { font-family: ui-monospace, monospace; font-size: 1.125rem; }
+    </style>
+    <script type="module" src="./service.js"></script>
+  </head>
+  <body>
+    <main>
+      <h1>Демосервис ShiftSec</h1>
+      <div id="service" role="status"></div>
+      <noscript>Включите JavaScript, чтобы увидеть имя сервиса.</noscript>
+    </main>
+  </body>
+</html>
